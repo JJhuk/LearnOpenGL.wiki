@@ -203,6 +203,6 @@ glClearColor를 사용하여 화면을 지우는 색상을 지정합니다. glCl
 ![hellowindow2](https://user-images.githubusercontent.com/31194565/104086734-a8c8b100-529d-11eb-92e8-d3268c1b5311.png)
 
 
-The full source code of the application can be found [here](https://learnopengl.com/code_viewer_gh.php?code=src/1.getting_started/1.2.hello_window_clear/hello_window_clear.cpp).
+전체 소스 코드는 [여기](https://learnopengl.com/code_viewer_gh.php?code=src/1.getting_started/1.2.hello_window_clear/hello_window_clear.cpp)에서 볼 수 있습니다.
 
-So right now we got everything ready to fill the render loop with lots of rendering calls, but that's for the [next](https://learnopengl.com/Getting-started/Hello-Triangle) chapter. I think we've been rambling long enough here.
+지금 우리는 [다음챕터](https://learnopengl.com/Getting-started/Hello-Triangle)를 위한 많은 렌더링 호출로 렌더링 루프를 채울 모든 준비를 마쳤습니다,
