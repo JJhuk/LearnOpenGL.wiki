@@ -1,1 +1,1 @@
-Welcome to the LearnOpenGL wiki!
+오역이 있을 수 있습니다 ㅠ
